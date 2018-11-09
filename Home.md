@@ -12,5 +12,3 @@ Keppler Admin es un CMS con un entorno de desarrollo que cuenta con una base de 
 * Integración con framework fronte-end para el administrativo con AdminLTE
 * Integración con framework javascript VueJS
 * Integración sitemap dinamicos con Sitemap Generator
-
-![](https://media.giphy.com/media/k0CJuMw9h7m3S/giphy.gif)
